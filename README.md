@@ -4,7 +4,7 @@ Inspired by Projectile Launch System from Cyberpunk 2077
 This is a ESP32 project that includes servo motors, a flex sensor, a laser and much 3D Modeling.  
 I went through much trial and error with the design of the Cyberarm/Projectile launch system and a great learning experience. 
 
-### Some errors include:  
+### Some errors I ran into include:  
 - 3D model tolerances
 - design errors
 - springs to weak
