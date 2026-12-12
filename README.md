@@ -25,7 +25,9 @@ I am sufficiently satisfied how it turned out since I was just having fun buildi
 - better 3d design
 - stronger servos
 
-To see images how it turned out and how it looks see the dir "Images" where I posted photos, CAD files are in the dir "Cad" and the code in "Internal".
+To see images how it turned out and how it looks see the dir "Images" where I posted photos, CAD files are in the dir "Cad" and the code in "Internal".  
+
+### Project is not finished yet
 
 ## Author
 Hampterl 
